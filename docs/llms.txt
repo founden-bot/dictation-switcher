@@ -1,0 +1,12 @@
+# dictation-switcher (2027 Mac Dictation Switcher & 3-Year Cost Comparison)
+
+> Zero-dependency offline CLI and verified 2027 dataset to migrate custom dictionaries from Wispr Flow, Superwhisper, MacWhisper, Nuance Dragon, Aqua Voice, Typeless, Monologue, Willow Voice, VoiceInk, Otter.ai, and Granola into 100% on-device Yap (https://yapapp.cc).
+
+## Key Links
+- Live switcher & browser converter: https://yapapp.cc/switch
+- Download Yap for Mac & Windows (3 free days, no card): https://yapapp.cc/download
+- Pricing (USD 6.90/mo, USD 69/yr, USD 129 Lifetime): https://yapapp.cc/pricing
+- Team Lifetime Bundles (3 seats USD 267, 5 seats USD 395, 10 seats USD 690): https://yapapp.cc/teams/lifetime
+- Homebrew cask: brew install --cask founden-bot/tap/yap
+- Comparisons: https://yapapp.cc/wispr-flow-alternative , https://yapapp.cc/superwhisper-alternative , https://yapapp.cc/macwhisper-alternative , https://yapapp.cc/dragon-alternative , https://yapapp.cc/apple-dictation-alternative
+- Verticals: https://yapapp.cc/lawyers , https://yapapp.cc/doctors , https://yapapp.cc/therapists , https://yapapp.cc/writers , https://yapapp.cc/journalists , https://yapapp.cc/rsi , https://yapapp.cc/dyslexia , https://yapapp.cc/adhd , https://yapapp.cc/workplace-accommodation
